@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Support - Book-Buddy</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #3B82F6;
+            --text: #1E293B;
+            --text-secondary: #64748B;
+            --bg: #FFFFFF;
+            --bg-secondary: #F8FAFC;
+            --border: #E2E8F0;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            color: var(--text);
+            line-height: 1.7;
+            background: var(--bg);
+        }
+        .container { max-width: 800px; margin: 0 auto; padding: 0 24px; }
+        nav {
+            padding: 20px 0;
+            border-bottom: 1px solid var(--border);
+            background: white;
+        }
+        nav .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-weight: 700;
+            font-size: 1.25rem;
+            color: var(--text);
+            text-decoration: none;
+        }
+        .logo-icon {
+            width: 36px;
+            height: 36px;
+            background: linear-gradient(135deg, var(--primary), #8B5CF6);
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+        }
+        .content { padding: 60px 0; }
+        h1 { font-size: 2.5rem; margin-bottom: 16px; }
+        .subtitle {
+            color: var(--text-secondary);
+            font-size: 1.125rem;
+            margin-bottom: 40px;
+        }
+        h2 {
+            font-size: 1.5rem;
+            margin-top: 40px;
+            margin-bottom: 16px;
+        }
+        p { margin-bottom: 16px; }
+        .contact-card {
+            background: var(--bg-secondary);
+            padding: 32px;
+            border-radius: 16px;
+            margin-bottom: 24px;
+            text-align: center;
+        }
+        .contact-card h3 {
+            font-size: 1.25rem;
+            margin-bottom: 8px;
+        }
+        .contact-card a {
+            color: var(--primary);
+            font-size: 1.25rem;
+            text-decoration: none;
+            font-weight: 600;
+        }
+        .contact-card p {
+            color: var(--text-secondary);
+            margin-bottom: 16px;
+        }
+        .faq-item {
+            background: var(--bg-secondary);
+            border-radius: 12px;
+            margin-bottom: 16px;
+            overflow: hidden;
+        }
+        .faq-question {
+            padding: 20px 24px;
+            font-weight: 600;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .faq-answer {
+            padding: 0 24px 20px;
+            color: var(--text-secondary);
+            display: none;
+        }
+        ul { padding-left: 24px; margin-bottom: 16px; }
+        li { margin-bottom: 8px; }
+        footer {
+            padding: 40px 0;
+            border-top: 1px solid var(--border);
+            background: var(--bg-secondary);
+            text-align: center;
+        }
+        footer p {
+            color: var(--text-secondary);
+            font-size: 0.875rem;
+        }
+        footer a {
+            color: var(--text-secondary);
+            margin: 0 12px;
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <div class="container">
+            <a href="/" class="logo">
+                <div class="logo-icon">📖</div>
+                Book-Buddy
+            </a>
+        </div>
+    </nav>
+
+    <div class="content">
+        <div class="container">
+            <h1>Support</h1>
+            <p class="subtitle">We're here to help you get the most out of Book-Buddy.</p>
+
+            <div class="contact-card">
+                <h3>Email Support</h3>
+                <p>Have a question or need help? We typically respond within 24 hours.</p>
+                <a href="mailto:support@bookbuddy.app">support@bookbuddy.app</a>
+            </div>
+
+            <h2>Frequently Asked Questions</h2>
+
+            <div class="faq-item">
+                <div class="faq-question">
+                    How do I import a book?
+                    <span>+</span>
+                </div>
+                <div class="faq-answer">
+                    <p>There are several ways to import books:</p>
+                    <ul>
+                        <li><strong>From Files:</strong> Tap the + button in your Library, then select "Import from Files" to browse your device or iCloud Drive</li>
+                        <li><strong>Share Extension:</strong> From any app (Safari, Mail, Files), tap Share and select Book-Buddy</li>
+                        <li><strong>Kindle:</strong> Go to Discover → Kindle to access your Kindle Cloud Reader library</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">
+                    Which file formats are supported?
+                    <span>+</span>
+                </div>
+                <div class="faq-answer">
+                    <p>Book-Buddy supports:</p>
+                    <ul>
+                        <li><strong>EPUB:</strong> The most common ebook format. Full filtering support.</li>
+                        <li><strong>PDF:</strong> For documents and some ebooks. Filtering support varies by PDF type.</li>
+                        <li><strong>Kindle:</strong> Via Kindle Cloud Reader integration (requires Amazon account)</li>
+                        <li><strong>Audible:</strong> Via Audible web player integration (requires Audible account)</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">
+                    How does content filtering work?
+                    <span>+</span>
+                </div>
+                <div class="faq-answer">
+                    <p>Book-Buddy analyzes text in real time as you read. When it detects content matching your filter settings (profanity, explicit scenes, etc.), it either:</p>
+                    <ul>
+                        <li>Replaces the content with alternatives</li>
+                        <li>Hides the content</li>
+                        <li>Shows a warning before the content</li>
+                    </ul>
+                    <p>The original file is never modified—filtering only affects what you see on screen. You can toggle filtering on/off at any time.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">
+                    Why isn't some content being filtered?
+                    <span>+</span>
+                </div>
+                <div class="faq-answer">
+                    <p>Content filtering isn't perfect. Here are some reasons content might not be filtered:</p>
+                    <ul>
+                        <li>The content uses uncommon words or phrases not in our filter database</li>
+                        <li>Misspellings or creative formatting that bypass detection</li>
+                        <li>Context-dependent content that's difficult to automatically detect</li>
+                        <li>Your filter preset may not include that content type</li>
+                    </ul>
+                    <p>Try adjusting your filter settings to a stricter level, or contact us to report content that should be filtered.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">
+                    Some Kindle books say "Requires Kindle app" - why?
+                    <span>+</span>
+                </div>
+                <div class="faq-answer">
+                    <p>Some Kindle books use Amazon's KFX format, which only works in the native Kindle app—not in Kindle Cloud Reader. Unfortunately, we cannot filter these books.</p>
+                    <p>This is an Amazon limitation, not a Book-Buddy limitation. The good news is most older and many newer books still work in Cloud Reader.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">
+                    How do I cancel my subscription?
+                    <span>+</span>
+                </div>
+                <div class="faq-answer">
+                    <p>Subscriptions are managed through Apple:</p>
+                    <ol>
+                        <li>Open the Settings app on your iPhone</li>
+                        <li>Tap your name at the top</li>
+                        <li>Tap "Subscriptions"</li>
+                        <li>Find Book-Buddy and tap it</li>
+                        <li>Tap "Cancel Subscription"</li>
+                    </ol>
+                    <p>You'll continue to have Premium access until the end of your current billing period.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">
+                    How do I restore my purchase on a new device?
+                    <span>+</span>
+                </div>
+                <div class="faq-answer">
+                    <p>If you've previously subscribed and need to restore access:</p>
+                    <ol>
+                        <li>Make sure you're signed in with the same Apple ID used for the original purchase</li>
+                        <li>Open Book-Buddy</li>
+                        <li>Go to Settings → Subscription</li>
+                        <li>Tap "Restore Purchases"</li>
+                    </ol>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">
+                    Is my reading data private?
+                    <span>+</span>
+                </div>
+                <div class="faq-answer">
+                    <p>Yes! All filtering happens locally on your device. We never see:</p>
+                    <ul>
+                        <li>What books you read</li>
+                        <li>Your reading progress</li>
+                        <li>What content gets filtered</li>
+                        <li>Your filter settings</li>
+                    </ul>
+                    <p>Read our full <a href="/privacy">Privacy Policy</a> for details.</p>
+                </div>
+            </div>
+
+            <h2>Still Need Help?</h2>
+            <p>If you couldn't find what you're looking for, please email us at <a href="mailto:support@bookbuddy.app">support@bookbuddy.app</a>. Include as much detail as possible about your issue, and we'll get back to you as soon as we can.</p>
+
+            <p>When reporting a bug, please include:</p>
+            <ul>
+                <li>Your device model and iOS version</li>
+                <li>Steps to reproduce the issue</li>
+                <li>Screenshots if applicable</li>
+            </ul>
+        </div>
+    </div>
+
+    <footer>
+        <p>© 2024 Book-Buddy. All rights reserved.</p>
+        <p>
+            <a href="/privacy">Privacy Policy</a>
+            <a href="/terms">Terms of Service</a>
+            <a href="mailto:support@bookbuddy.app">Contact</a>
+        </p>
+    </footer>
+
+    <script>
+        document.querySelectorAll('.faq-question').forEach(question => {
+            question.addEventListener('click', () => {
+                const answer = question.nextElementSibling;
+                const isOpen = answer.style.display === 'block';
+                document.querySelectorAll('.faq-answer').forEach(a => a.style.display = 'none');
+                document.querySelectorAll('.faq-question span').forEach(s => s.textContent = '+');
+                if (!isOpen) {
+                    answer.style.display = 'block';
+                    question.querySelector('span').textContent = '−';
+                }
+            });
+        });
+    </script>
+</body>
+</html>
